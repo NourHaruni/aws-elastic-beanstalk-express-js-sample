@@ -133,7 +133,38 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "d9cbb837-04b4-46bd-8f47-d322f98f442d",
+                  "title": "Spoofing Attack",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "Attacker hijacks session cookies or uses credential stuffing to imperonsate a user on the login UI",
+                  "mitigation": "Enforce MFA, set https only and SameSite=Strict cookies flag, and apply login rate limiting",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                },
+                {
+                  "id": "354fc859-c8c9-499d-a930-3c7e43436c92",
+                  "title": "Repudiation Attack",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "User denies performing a critical UI action due to missing client-to-server session attribution.",
+                  "mitigation": "Bind every UI action to an authenticated user ID, timestamp, IP address, and cryptographic nonce in server logs.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 2,
+                "repudiation": 3
+              }
             }
           },
           {
@@ -253,7 +284,42 @@
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "a054bad6-a534-4186-924d-4f081b97ea10",
+                  "title": "New STRIDE threat 3",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "Attacker replays stolen bearer tokens or forges headers to impersonate an authenticated caller.",
+                  "mitigation": "Verify asymmetric JWT signatures (RS256), enforce strict iss/aud/exp checks, and use mTLS internally.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                },
+                {
+                  "id": "8fd0c2cc-59ea-42fd-83d3-e234b1531aec",
+                  "title": "DOS",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "Unbounded HTTP request bodies or slowloris connections exhaust server CPU, memory, or worker threads.",
+                  "mitigation": "Configure reverse-proxy payload size caps, strict socket timeouts, and per-IP/per-user API rate limiting.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -580,7 +646,40 @@
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "71eada10-030f-43e8-9475-21c7edb0c51a",
+                  "title": "Tampering Attack",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "SQL injection (SQLi) through unsanitized queries modifies, corrupts, or drops database tables.",
+                  "mitigation": "Use parameterized queries / prepared statements exclusively and revoke DROP/ALTER rights from the app DB user.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": ""
+                },
+                {
+                  "id": "f0e15a1f-6d26-4148-8633-05a293a11ecd",
+                  "title": "Information Disclosure Attack",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "Unencrypted storage volumes, snapshots, or internal DB traffic expose sensitive user records.",
+                  "mitigation": "Enable AES-256 encryption at rest via AWS KMS and enforce TLS encryption in transit (rds.force_ssl=1).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -612,6 +711,11 @@
             },
             "tools": {
               "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
                 "boundary",
                 "button-remove",
                 "vertices",
@@ -854,6 +958,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 6
   }
 }
