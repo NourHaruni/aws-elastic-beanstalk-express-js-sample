@@ -411,6 +411,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "TLS Query Result",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "TLS Query Result"
+            ],
+            "id": "4f7f53e6-fb87-46c4-bee8-ae208a68b380",
+            "source": {
+              "cell": "157f4f1b-8e83-42c0-833a-39489f797185",
+              "port": "00228e23-f43e-4e0c-95c1-8c1e2b5e2a30"
+            },
+            "target": {
+              "cell": "4610fcca-f405-45e7-9531-d8b7ffe55549",
+              "port": "370e2373-3a22-4ca3-b01b-f1d73b2a2374"
+            },
+            "vertices": [
+              {
+                "x": 840,
+                "y": 350
+              }
+            ]
+          },
+          {
             "position": {
               "x": 990,
               "y": 220
