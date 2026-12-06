@@ -40,6 +40,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -123,7 +124,6 @@
               ]
             },
             "id": "668e7e9e-0f4a-4dfd-b175-7749cae0632e",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "User Interface",
@@ -139,11 +139,11 @@
           {
             "position": {
               "x": 580,
-              "y": 220
+              "y": 195
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 110
             },
             "attrs": {
               "text": {
@@ -157,6 +157,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -240,7 +241,6 @@
               ]
             },
             "id": "4610fcca-f405-45e7-9531-d8b7ffe55549",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "Web Application",
@@ -254,6 +254,108 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS User Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS User Request"
+            ],
+            "id": "972e99aa-c148-4f70-8a96-e06116cd2696",
+            "source": {
+              "cell": "668e7e9e-0f4a-4dfd-b175-7749cae0632e",
+              "port": "6bf5755f-8074-4376-bac9-4642ff66c924"
+            },
+            "target": {
+              "cell": "4610fcca-f405-45e7-9531-d8b7ffe55549",
+              "port": "eb844a42-9569-493c-a064-1468df243330"
+            },
+            "vertices": [
+              {
+                "x": 410,
+                "y": 180
+              },
+              {
+                "x": 460,
+                "y": 180
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "419059de-c011-491b-9297-0ff0f0db7c00",
+            "source": {
+              "cell": "4610fcca-f405-45e7-9531-d8b7ffe55549",
+              "port": "eb844a42-9569-493c-a064-1468df243330"
+            },
+            "target": {
+              "cell": "668e7e9e-0f4a-4dfd-b175-7749cae0632e",
+              "port": "6bf5755f-8074-4376-bac9-4642ff66c924"
             }
           }
         ]
