@@ -357,6 +357,179 @@
               "cell": "668e7e9e-0f4a-4dfd-b175-7749cae0632e",
               "port": "6bf5755f-8074-4376-bac9-4642ff66c924"
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "TLS SQL Query",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "TLS SQL Query"
+            ],
+            "id": "d4ef973e-d310-4b8d-b917-ebdf29d94a57",
+            "source": {
+              "cell": "4610fcca-f405-45e7-9531-d8b7ffe55549",
+              "port": "370e2373-3a22-4ca3-b01b-f1d73b2a2374"
+            },
+            "target": {
+              "cell": "157f4f1b-8e83-42c0-833a-39489f797185",
+              "port": "00228e23-f43e-4e0c-95c1-8c1e2b5e2a30"
+            },
+            "vertices": [
+              {
+                "x": 840,
+                "y": 160
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 990,
+              "y": 220
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "1129d8b6-c4f6-4a76-addf-043a52e54cea"
+                },
+                {
+                  "group": "right",
+                  "id": "87283472-4563-43ed-8ca8-632c0d45eff0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4681b0e4-e604-433b-880a-9f908ae4e3af"
+                },
+                {
+                  "group": "left",
+                  "id": "00228e23-f43e-4e0c-95c1-8c1e2b5e2a30"
+                }
+              ]
+            },
+            "id": "157f4f1b-8e83-42c0-833a-39489f797185",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Store",
+              "name": "Store",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
           }
         ]
       }
